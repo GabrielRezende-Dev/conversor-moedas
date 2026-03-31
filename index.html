@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <title>Conversor de moedas</title>
+</head>
+
+<body>
+    <div>
+        <img src="./assents/nuvem.png" alt="nuvem" class="image">
+    </div>
+    <main>
+        <label class="text1">
+            Converter <b>de</b>
+            <select class="select1">
+                <option value="real">R$ Real Brasileiro</option>
+            </select>
+        </label>
+        <label class="text2">
+            Converter <b>para</b>
+            <select class="select2">
+                <option value="dolar">$ Dólar Americano</option>
+                <option value="euro">€ Euro</option>
+                <option value="libra">£ Libra</option>
+                <option value="bitcoin">₿ Bitcoin</option>
+            </select>
+        </label>
+        <label class="text3">
+            Valor
+            <input class="input1" placeholder="Digite um valor">
+        </label>
+        <button class="convert-button">Converter</button>
+        <section class="conversor-moedas">
+            <div>
+                <img class="flag1" src="./assents/real.png" class="all-money" alt="moeda-converter">
+                <p class="moeda all-money cm1">Real</p>
+                <p class="all-money money1">R$ 0,00</p>
+            </div>
+            <div>
+                <img src="./assents/Vector.png" class="seta all-money" alt="seta">
+            </div>
+            <div>
+                <img class="flag2" src="./assents/dolar.png" alt="moeda-convertida">
+                <p class="moeda all-money cm2">Dólar</p>
+                <p class="all-money money2">$ 0.00</p>
+            </div>
+        </section>
+    </main>
+</body>
+<script src="script.js"></script>
+
+</html>
